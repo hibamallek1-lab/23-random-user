@@ -1,0 +1,98 @@
+*,
+::after,
+::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #f1f5f8;
+  color: #102a42;
+  line-height: 1.5;
+}
+
+.block {
+  min-height: 50vh;
+}
+
+.bcg-black {
+  background: #222;
+}
+
+.container {
+  width: 90vw;
+  max-width: 620px;
+  background: #fff;
+  margin: -10rem auto 3rem;
+  position: relative;
+  padding: 2.5rem 2rem 3rem;
+  border-radius: 0.25rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.user-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.user-title {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #617d98;
+  font-size: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+.user-value {
+  font-size: 1.75rem;
+  text-transform: capitalize;
+  letter-spacing: 2px;
+  margin-bottom: 1.5rem;
+  word-break: break-word;
+}
+
+.values {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+.icon {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: #102a42;
+  cursor: pointer;
+  transition: color 0.3s linear;
+}
+
+.icon.active,
+.icon:hover {
+  color: #49a6e9;
+}
+
+.btn {
+  text-transform: uppercase;
+  background: #49a6e9;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.25rem;
+  letter-spacing: 2px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.8rem;
+  transition: background 0.3s linear;
+}
+
+.btn:hover {
+  background: #2d84c8;
+}

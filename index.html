@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random User</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="block bcg-black"></section>
+      <section class="block">
+        <div class="container">
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="random user"
+            class="user-img"
+          />
+          <p class="user-title">my name is</p>
+          <h3 class="user-value">susan smith</h3>
+          <div class="values">
+            <button class="icon active" data-value="name" aria-label="name">
+              <i class="fas fa-user"></i>
+            </button>
+            <button class="icon" data-value="email" aria-label="email">
+              <i class="fas fa-envelope-open"></i>
+            </button>
+            <button class="icon" data-value="age" aria-label="age">
+              <i class="fas fa-birthday-cake"></i>
+            </button>
+            <button class="icon" data-value="street" aria-label="street">
+              <i class="fas fa-map"></i>
+            </button>
+            <button class="icon" data-value="phone" aria-label="phone">
+              <i class="fas fa-phone"></i>
+            </button>
+            <button class="icon" data-value="password" aria-label="password">
+              <i class="fas fa-lock-open"></i>
+            </button>
+          </div>
+          <button class="btn">random user</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
